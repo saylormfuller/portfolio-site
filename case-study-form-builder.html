@@ -340,7 +340,7 @@
             <span class="desktop-frame-dot"></span>
           </div>
           <figure class="case-media desktop-frame-screen">
-            <video controls preload="metadata">
+            <video controls autoplay loop muted playsinline preload="metadata">
               <source src="form-builder-design-iteration.reencoded.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
@@ -352,18 +352,8 @@
             const init = async () => {
               const video = document.querySelector('video');
               if (!video || video.dataset.blobLoaded === 'true') return;
-              const source = video.querySelector('source[src]');
-              const sourceUrl = source && source.getAttribute('src');
-              if (!sourceUrl) return;
-              try {
-                const response = await fetch(sourceUrl);
-                if (!response.ok) return;
-                const blob = await response.blob();
-                video.src = URL.createObjectURL(blob);
-                video.dataset.blobLoaded = 'true';
-                video.load();
-              } catch (_error) {
-                // Keep the direct source fallback.
+              if (typeof window.loadVideoBlobFromSource === 'function') {
+                await window.loadVideoBlobFromSource(video);
               }
             };
 

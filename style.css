@@ -736,6 +736,9 @@ section {
 .project-card.analytics-card .project-img img {
   object-position: center 22%;
 }
+.project-card.external-rentals-card .project-img img {
+  object-position: center 30%;
+}
 .project-card.stela-card .project-img img {
   object-position: center 18%;
 }

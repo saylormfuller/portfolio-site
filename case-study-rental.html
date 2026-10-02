@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>External Rental Feature — Case Study | Saylor Fuller</title>
+  <title>Designing an AI Event Assistant to Tackle 70% of Rental Dead Ends — Case Study | Saylor Fuller</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -24,6 +24,59 @@
       color: var(--text-muted);
       max-width: 700px;
       margin-bottom: 2rem;
+    }
+
+    .case-media {
+      margin: 1.5rem 0 0.5rem;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--case-surface);
+    }
+    .case-media.hero-callout {
+      margin-top: 2rem;
+      max-width: 660px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .case-media img,
+    .case-media video {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .desktop-frame {
+      max-width: 1040px;
+      margin: 2rem auto 0.5rem;
+      border-radius: 14px;
+      border: 1px solid #2f3344;
+      background: #0f1320;
+      padding: 0.75rem;
+      box-shadow: 0 16px 36px rgba(14, 17, 29, 0.35);
+    }
+    .desktop-frame-top {
+      height: 24px;
+      border-radius: 8px;
+      background: linear-gradient(180deg, #1f2640 0%, #171d31 100%);
+      border: 1px solid #303a58;
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0 0.6rem;
+    }
+    .desktop-frame-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #8f97b8;
+      opacity: 0.9;
+    }
+    .desktop-frame-screen {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #2f3344;
+      background: #0b0f1b;
     }
     
     .case-study-meta {
@@ -141,6 +194,112 @@
       border-radius: 12px;
     }
 
+    .comparison-intro {
+      max-width: 860px;
+    }
+
+    .comparison-main-title {
+      font-size: 1.65rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .comparison-grid {
+      display: grid;
+      gap: 2.75rem;
+      margin: 2rem 0 3.5rem;
+      padding-left: 1.1rem;
+      border-left: 3px solid var(--border);
+    }
+
+    .comparison-group {
+      display: grid;
+      gap: 1.2rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .comparison-group:first-child {
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    .comparison-group-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.25;
+      margin-bottom: 0.2rem;
+    }
+
+    .comparison-group-note {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      max-width: 780px;
+    }
+
+    .comparison-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .comparison-item {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .comparison-card {
+      margin: 0;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--case-surface);
+    }
+
+    .comparison-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: "Inter", var(--font-sans), sans-serif;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .comparison-title span {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 2.4rem;
+      padding: 0.25rem 0.6rem;
+      margin-right: 0.45rem;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--white);
+      font-family: "Inter", var(--font-sans), sans-serif;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      vertical-align: middle;
+    }
+
+    .comparison-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .comparison-note {
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      max-width: 720px;
+    }
+
     .back-link {
       display: inline-flex;
       align-items: center;
@@ -185,10 +344,24 @@
     <section class="case-study-header">
       <div class="container">
         <a href="index.html#projects" class="back-link">← Back to Projects</a>
-        <h1>External Rental Feature</h1>
+        <h1>Designing an AI Event Assistant to Tackle 70% of Rental Dead Ends</h1>
         <p class="case-study-intro">
-          Designed an end-to-end External Rentals experience that centralizes pricing, payments, insurance, waivers, and task management for K–12 schools.
+          Designed an AI Event Agent that guides renters through the rental process, helping them build a complete request tailored to their event before submitting it to the school.
         </p>
+
+        <div class="desktop-frame">
+          <div class="desktop-frame-top" aria-hidden="true">
+            <span class="desktop-frame-dot"></span>
+            <span class="desktop-frame-dot"></span>
+            <span class="desktop-frame-dot"></span>
+          </div>
+          <figure class="case-media desktop-frame-screen">
+            <video controls autoplay loop muted playsinline preload="metadata">
+              <source src="external-rentals-video.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </figure>
+        </div>
 
         <div class="case-study-meta">
           <div class="meta-item">
@@ -213,114 +386,199 @@
 
     <section class="case-study-section">
       <div class="container">
-        <h2>Overview</h2>
+        <h2 data-subhead="Building Smarter Rental Requests">Overview</h2>
         <p>
-          Many K–12 schools manage facility rentals through spreadsheets, emails, and paper forms, creating unnecessary administrative work. I designed an end-to-end External Rentals experience that centralizes pricing, payments, insurance, waivers, and staff task management in one system.
-        </p>
-        <p>
-          I also created a self-service portal where renters can submit documents, track reservation status, and communicate directly with school staff, making the process simpler for everyone involved.
+          School facility rentals were managed across spreadsheets, emails, and paper forms, creating delays for renters and staff. I designed an <strong>AI Event Agent</strong> that guides renters from event details to submission, helping them build complete requests before a coordinator ever has to step in.
         </p>
       </div>
     </section>
 
     <section class="case-study-section">
       <div class="container">
-        <h2>Problem</h2>
+        <h2 data-subhead="70% of Rental Requests Go Nowhere">Problem</h2>
         <p>
-          Schools relied on fragmented processes to manage facility rentals for community organizations. Rental requests often required weeks of back-and-forth communication, manual approvals, payment collection, insurance verification, waiver management, and coordination across multiple departments.
+          Renting a school facility involved long back-and-forth between renters and administrators. Nearly <strong>70% of inquiries never became reservations</strong>, usually because availability, total cost, or requirements were discovered too late.
         </p>
         <p>
-          Administrators lacked a centralized system to manage these workflows, creating unnecessary administrative overhead and a frustrating experience for both schools and renters.
-        </p>
-      </div>
-    </section>
-
-    <section class="case-study-section">
-      <div class="container">
-        <h2>Solution</h2>
-        <p>
-          I designed an end-to-end External Rentals platform that streamlines the entire rental lifecycle for both school administrators and external organizations.
-        </p>
-        <p>
-          The solution includes an internal management portal for approvals, payments, forms, staff coordination, and messaging, alongside a self-service renter portal where organizations can submit requests, upload required documents, receive quotes, and track the status of their reservation.
+          The challenge was to surface key constraints earlier so renters could self-qualify and schools received stronger requests.
         </p>
       </div>
     </section>
 
     <section class="case-study-section">
       <div class="container">
-        <h2>Process</h2>
-        <h3>Research & Discovery</h3>
+        <h2 data-subhead="From Start to Submit, With AI">Solution</h2>
         <p>
-          While interviewing school administrators about event management, we uncovered an unexpected opportunity. Beyond ticketing, schools consistently identified facility rentals as one of their most time-consuming administrative processes.
+          I designed an <strong>AI Event Agent</strong> that replaces a static form with guided decision-making. Renters describe their event, see relevant spaces and add-ons, and understand pricing and requirements as they go, resulting in clearer submissions and less manual follow-up.
+        </p>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2 data-subhead="Rethinking Rentals With an AI Event Assistant">Process</h2>
+        <h3>Research &amp; Discovery</h3>
+        <p>
+          I interviewed <strong>school administrators and external rental organizations</strong> to map where requests stalled.
         </p>
         <p>
-          Although every district handled rentals differently, the underlying workflow remained remarkably consistent.
+          Both sides described the same pain: important details (space fit, add-ons, price, insurance) surfaced late, after too much communication. Renters wanted upfront clarity; schools wanted complete requests.
         </p>
 
         <h3>Key Insights</h3>
         <ul class="insights-list">
-          <li>Rental requests involved multiple rounds of communication before approval.</li>
-          <li>Schools collected payments, waivers, insurance documents, and rental agreements through separate systems.</li>
-          <li>Coordinating internal departments (custodial, athletics, audiovisual, administration) required extensive manual follow-up.</li>
-          <li>Renters lacked visibility into where their request stood, resulting in frequent status inquiries.</li>
+          <li><strong>High friction:</strong> Time was lost clarifying information that should have been available upfront.</li>
+          <li><strong>Low confidence:</strong> Renters could not quickly tell whether a space, price, and requirements matched their event.</li>
+          <li><strong>Weak submissions:</strong> Incomplete requests increased review time and contributed to low conversion.</li>
         </ul>
-        <p>
-          These interviews revealed an opportunity to centralize the entire rental process within Vega while creating a new revenue opportunity for the platform.
-        </p>
 
         <h3>Opportunity</h3>
         <p>
-          The challenge wasn't simply digitizing rental requests. We needed to design a system that connected two completely different user groups, school administrators and external renters, while supporting complex internal workflows happening behind the scenes.
-        </p>
-        <p>
-          The guiding design principle became: Create one shared workflow that serves two very different user experiences.
+          The opportunity was not to digitize a form, but to create a guided assistant that helps renters decide before they submit, while giving schools better-qualified requests to review.
         </p>
 
-        <h3>User Flows</h3>
+        <h3>User Flow</h3>
         <p>
-          Before designing interfaces, I mapped the complete rental lifecycle to identify where each user interacted with the system.
+          I mapped the renter journey to define the key decisions the assistant should support: event fit, space selection, add-ons, requirements, and submission readiness.
         </p>
 
         <div class="flow-grid">
           <div class="flow-card">
-            <img src="external-renter-journey.svg" alt="External Renter Journey diagram" loading="lazy" />
-          </div>
-          <div class="flow-card">
-            <img src="internal-school-workflow.svg" alt="Internal School Workflow diagram" loading="lazy" />
+            <img src="Case Study Content/External Rentals/Flow Chart.png" alt="Current External Renter Flow diagram" loading="lazy" />
           </div>
         </div>
         <p>
-          Mapping both journeys together exposed opportunities to eliminate duplicate work while improving transparency for everyone involved.
+          This made the role of AI clear: <strong>guide decisions in context, not just auto-fill a form.</strong>
         </p>
 
-        <h3>Design & Iteration</h3>
+        <h3>Design &amp; Iteration</h3>
         <p>
-          Rather than creating isolated tools for each task, I designed a connected platform that supports the entire rental lifecycle.
+          I used Figma Make and Claude Design to rapidly prototype multiple assistant patterns.
         </p>
         <p>
-          The internal experience allows administrators to review and approve rental requests, generate quotes and collect payments, request waivers and proof of insurance, assign responsibilities to internal staff, coordinate communication through a centralized messaging portal, and track every rental from request through completion.
+          Early concepts were functional but still felt like forms with chat layered on top. Through iterative prompting and refinement, I shifted the experience toward clearer guidance, stronger visual hierarchy, and better in-flow decision support.
         </p>
-        <p>
-          The external experience enables renters to submit and edit rental requests, upload required documents, view approval status, receive pricing information, complete payments, and communicate directly with school staff without relying on fragmented email threads.
+
+        <h3 class="comparison-main-title">V1 vs. V2 Comparison</h3>
+        <p class="comparison-intro">
+          V1 is the initial AI-generated concept. V2 is the refined version shaped with AI, the design system, and visual design decisions. Each pair compares the same screen state.
         </p>
-        <p>
-          Throughout the design process, I focused on reducing administrative overhead while keeping both user experiences simple and transparent.
-        </p>
+
+        <div class="comparison-grid" aria-label="V1 and V2 design comparison">
+          <div class="comparison-group">
+            <div>
+              <div class="comparison-group-title">Starting a Request</div>
+              <div class="comparison-group-note">Entry point and first guidance moment.</div>
+            </div>
+            <div class="comparison-row">
+              <div class="comparison-item">
+                <div class="comparison-title"><span>V1</span> AI-generated starting point</div>
+                <figure class="comparison-card">
+                  <img src="Case Study Content/External Rentals/images/Starting a request V1.png" alt="V1 starting a request screen created by AI" loading="lazy" />
+                </figure>
+              </div>
+              <div class="comparison-item">
+                <div class="comparison-title"><span>V2</span> Final version refined with AI and the design system</div>
+                <figure class="comparison-card">
+                  <img src="Case Study Content/External Rentals/images/Starting a request V2.png" alt="V2 starting a request screen refined with the design system" loading="lazy" />
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <div class="comparison-group">
+            <div>
+              <div class="comparison-group-title">Request in Progress</div>
+              <div class="comparison-group-note">Mid-flow decision support and clarity.</div>
+            </div>
+            <div class="comparison-row">
+              <div class="comparison-item">
+                <div class="comparison-title"><span>V1</span> AI-generated starting point</div>
+                <figure class="comparison-card">
+                  <img src="Case Study Content/External Rentals/images/Request in progress V1.png" alt="V1 request in progress screen created by AI" loading="lazy" />
+                </figure>
+              </div>
+              <div class="comparison-item">
+                <div class="comparison-title"><span>V2</span> Final version refined with AI and the design system</div>
+                <figure class="comparison-card">
+                  <img src="Case Study Content/External Rentals/images/Request in progress V2.png" alt="V2 request in progress screen refined with the design system" loading="lazy" />
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <div class="comparison-group">
+            <div>
+              <div class="comparison-group-title">Viewing Request</div>
+              <div class="comparison-group-note">Pre-submit review and confidence check.</div>
+            </div>
+            <div class="comparison-row">
+              <div class="comparison-item">
+                <div class="comparison-title"><span>V1</span> AI-generated starting point</div>
+                <figure class="comparison-card">
+                  <img src="Case Study Content/External Rentals/images/Viewing Request V1.png" alt="V1 viewing request screen created by AI" loading="lazy" />
+                </figure>
+              </div>
+              <div class="comparison-item">
+                <div class="comparison-title"><span>V2</span> Final version refined with AI and the design system</div>
+                <figure class="comparison-card">
+                  <img src="Case Study Content/External Rentals/images/Viewing Request V2.png" alt="V2 viewing request screen refined with the design system" loading="lazy" />
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <div class="comparison-group">
+            <div>
+              <div class="comparison-group-title">Request Submitted</div>
+              <div class="comparison-group-note">Confirmation and next-step communication.</div>
+            </div>
+            <div class="comparison-row">
+              <div class="comparison-item">
+                <div class="comparison-title"><span>V1</span> AI-generated starting point</div>
+                <figure class="comparison-card">
+                  <img src="Case Study Content/External Rentals/images/Request submitted V1.png" alt="V1 request submitted screen created by AI" loading="lazy" />
+                </figure>
+              </div>
+              <div class="comparison-item">
+                <div class="comparison-title"><span>V2</span> Final version refined with AI and the design system</div>
+                <figure class="comparison-card">
+                  <img src="Case Study Content/External Rentals/images/Request submitted V2.png" alt="V2 request submitted screen refined with the design system" loading="lazy" />
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="case-study-section">
       <div class="container">
-        <h2>Outcome</h2>
+        <h2 data-subhead="Where AI Meets Real User Needs">Outcome</h2>
         <p>
-          The External Rentals platform transformed a highly manual, fragmented workflow into a centralized experience for both schools and community organizations.
+          The assistant turned a fragmented rental flow into a guided experience where renters could evaluate fit, cost, and requirements before submitting.
+        </p>
+        <h3>Specific Results</h3>
+        <ul class="insights-list">
+          <li><strong>Earlier decision clarity:</strong> Availability, pricing, add-ons, and insurance expectations are surfaced during the request flow instead of after submission.</li>
+          <li><strong>Stronger request quality:</strong> The guided flow helps renters submit more complete requests with fewer missing details for administrators to chase down.</li>
+          <li><strong>Lower coordination friction:</strong> Key questions are answered in-flow, reducing avoidable back-and-forth between renters and school staff.</li>
+          <li><strong>Clearer end-state communication:</strong> Confirmation and request-status screens set better expectations about what happens next.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2 data-subhead="From One School to an Entire District">What&apos;s Next</h2>
+        <p>
+          Next, the assistant can expand into a <strong>district-wide rental network</strong> that recommends best-fit facilities across schools based on availability, capacity, amenities, and cost.
         </p>
         <p>
-          By bringing requests, approvals, payments, documentation, staff coordination, and messaging into a single system, the solution reduced administrative complexity while improving visibility throughout the rental process.
+          Pairing that with request-level messaging would keep renter and staff communication in one place, making coordination faster and more scalable.
         </p>
         <p>
-          This project reinforced the importance of designing beyond individual screens. Solving the problem required understanding an entire service ecosystem and creating connected experiences that met the needs of multiple user groups while supporting complex organizational workflows.
+          Another opportunity is to extend the Event Agent into internal Vega workflows, such as helping school staff create and plan <strong>internal school events</strong> using the same guided setup model.
         </p>
       </div>
     </section>

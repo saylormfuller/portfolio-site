@@ -331,73 +331,65 @@
 
     <section class="case-study-section">
       <div class="container">
-        <h2>Overview</h2>
+        <h2 data-subhead="A familiar experience, built for a complicated system">Overview</h2>
         <p>
-          As Vega expanded into ticketing, families needed a simple way to purchase tickets for multiple student events. I designed a Cart & Checkout experience that streamlined the buying process while accommodating a complex multi-school ecosystem, where tickets from different schools could not be processed in a single transaction.
+          Vega was growing fast, and families were behaving like any other online shopper: they wanted to compare, save, and buy tickets without thinking about complex internal rules. But the platform was still built around single-event transactions, which made even simple multi-event purchases feel fragmented.
         </p>
         <p>
-          The result was an intuitive flow that reduced friction, clearly communicated purchase limitations, and made it easy for parents to complete multiple event purchases.
-        </p>
-      </div>
-    </section>
-
-    <section class="case-study-section">
-      <div class="container">
-        <h2>Problem</h2>
-        <p>
-          Vega's ticketing platform was originally designed around a single-event purchasing model. As ticket sales increased, research revealed that families often purchased tickets for multiple events at once, including events across different schools.
-        </p>
-        <p>
-          While users expected a familiar cart and checkout experience, Vega's payment architecture required each school to receive payments through separate transactions. The challenge was to create a unified shopping experience while respecting these technical and financial constraints.
+          I designed a Cart & Checkout experience that gave users the familiar shopping flow they expected while respecting the fact that each school processes payments separately. The result was a purchase journey that felt simple, cohesive, and reassuring even in a system with real operational constraints.
         </p>
       </div>
     </section>
 
     <section class="case-study-section">
       <div class="container">
-        <h2>Solution</h2>
+        <h2 data-subhead="The flow users expected was not the flow the system had">Problem</h2>
         <p>
-          I designed a Cart & Checkout experience that allows users to collect tickets from multiple events into a single cart while intelligently grouping purchases by organization during checkout.
+          Vega's ticketing platform initially supported one-event purchases at a time, but families were already using it in a broader way. Parents were frequently buying tickets for several events in a single session, often across multiple schools, and they expected the same continuity they had seen in other consumer shopping experiences.
         </p>
         <p>
-          Rather than exposing backend payment limitations, the experience guides users through a series of simple, connected transactions that feel like one continuous flow.
+          The hidden challenge was structural: each school managed its own payment flow, so tickets from different organizations could not be processed in a single transaction. That meant the experience had to feel like one checkout while still supporting multiple separate payments behind the scenes.
+        </p>
+        <p>
+          Without a clear solution, the experience risked feeling fragmented, confusing, and unnecessarily repetitive for families trying to complete purchases quickly.
         </p>
       </div>
     </section>
 
     <section class="case-study-section">
       <div class="container">
-        <h2>Process</h2>
-        <h3>Research & Discovery</h3>
+        <h2 data-subhead="One cart, many organizations">Solution</h2>
         <p>
-          As Vega expanded its ticketing platform, our team interviewed parents and school administrators to better understand purchasing behaviors. While we initially assumed users would buy tickets one event at a time, interviews revealed a much different workflow.
+          I designed a Cart & Checkout flow that let users collect tickets from multiple events into a single shopping cart while automatically grouping purchases by organization during checkout.
+        </p>
+        <p>
+          Instead of forcing users to understand backend payment limitations, the experience guided them through a series of simple, connected transactions that felt like one continuous purchase journey. The product kept the mental model familiar while making the system's constraints visible only when they mattered.
+        </p>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2 data-subhead="Designing around how families actually shop">Process</h2>
+        <h3>Listening to Real Purchase Behavior</h3>
+        <p>
+          We began by speaking with parents and school administrators to understand how ticket buying actually happened in the real world. What we expected to be a simple one-event workflow turned out to be much more dynamic: families were often planning across multiple events, multiple organizations, and multiple student activities at once.
         </p>
 
-        <h3>Key Insights</h3>
+        <h3>What We Learned</h3>
         <ul class="insights-list">
-          <li>Parents often purchase tickets for several events in one session.</li>
-          <li>Families frequently have students attending multiple schools.</li>
-          <li>Users wanted the flexibility to browse events before committing to checkout.</li>
-          <li>Purchasing tickets individually created unnecessary friction and repeated payment steps.</li>
+          <li>Parents often purchased tickets for several events in one session.</li>
+          <li>Families frequently had students attending more than one school.</li>
+          <li>Users wanted flexibility to browse and compare before committing to checkout.</li>
+          <li>Buying tickets individually created unnecessary friction and repeated payment steps.</li>
         </ul>
         <p>
-          These findings uncovered an opportunity to rethink the purchasing experience around how families actually plan and attend school events.
+          These insights made the opportunity clear: the product needed to support how families actually planned events, not just how the system was technically structured.
         </p>
 
-        <h3>Opportunity</h3>
+        <h3>Mapping the Reality</h3>
         <p>
-          The obvious solution was to introduce a shopping cart, but implementing one introduced a unique challenge.
-        </p>
-        <p>
-          Because each school manages its own finances, tickets from different organizations could not be processed within a single payment transaction.
-        </p>
-        <p>
-          The design challenge became: How might we create the feeling of one checkout experience while processing multiple transactions behind the scenes?
-        </p>
-
-        <h3>User Flows</h3>
-        <p>
-          I mapped the purchasing journey to understand where users expected continuity and where system limitations required separate actions.
+          I mapped the ticket purchase journey to identify where users expected continuity and where system constraints required separation. The key insight was that users did not care which school processed the payment—they cared that the purchase experience felt coherent and predictable.
         </p>
         <div class="flow-grid">
           <div class="flow-card">
@@ -408,18 +400,15 @@
           </div>
         </div>
         <p>
-          Rather than asking users to manually separate purchases, the system organized tickets automatically and guided them through each transaction with clear progress indicators.
+          Rather than asking users to manually separate purchases, the system organized tickets automatically and kept them moving through a clear, guided sequence.
         </p>
 
-        <h3>Design & Iteration</h3>
+        <h3>Designing for Clarity</h3>
         <p>
-          The primary design goal was minimizing the visibility of technical complexity.
+          The design goal was simple: reduce the visibility of technical complexity without hiding important information. I explored ways to keep all selected tickets together in one cart, clearly explain why purchases were grouped by organization, preserve context between transactions, and reduce the repetition that came with multi-school purchases.
         </p>
         <p>
-          I explored ways to keep all selected tickets together in a single cart, clearly communicate why purchases were grouped by organization, maintain context between transactions so users never felt like they were starting over, and reduce repetitive actions during multi-school purchases.
-        </p>
-        <p>
-          Throughout the design process, I prioritized transparency over surprise, ensuring users always understood what was happening and what step came next.
+          Throughout the process, I prioritized transparency over surprise. Users always needed to know what was happening, what was grouped together, and what step came next.
         </p>
         <div class="media-stack">
           <figure class="case-media">
@@ -434,15 +423,30 @@
 
     <section class="case-study-section">
       <div class="container">
-        <h2>Outcome</h2>
+        <h2 data-subhead="Turning a technical constraint into a smoother path">Outcome</h2>
         <p>
-          The final experience transformed Vega's ticket purchasing workflow from a single-event transaction into a flexible, family-centered shopping experience.
+          The final experience transformed Vega's purchase flow from a disconnected, single-event transaction into a more flexible, family-centered shopping journey.
         </p>
         <p>
-          Users could browse and save tickets across multiple events before checking out, while the system seamlessly handled separate organization payments behind the scenes.
+          Users could browse and save tickets across multiple events before checkout, while the system handled separate organization payments behind the scenes without forcing them to understand the complexity. The result was a purchase experience that felt continuous, credible, and considerably easier to complete.
         </p>
         <p>
-          This project reinforced that great UX is not about removing every technical constraint, it is about designing experiences that keep those constraints invisible whenever possible.
+          This project reinforced a core design lesson: great user experience does not require removing every technical constraint. It requires designing in a way that keeps those constraints invisible whenever possible and makes every next step feel obvious.
+        </p>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2 data-subhead="A smarter way to guide purchase decisions">What's Next</h2>
+        <p>
+          The first version of this flow solved the foundational problem: it let users shop the way they naturally expected, even when the system behind the scenes had multiple payment boundaries. The next step would be to make this experience even more intelligent by anticipating the user's intent earlier in the process.
+        </p>
+        <p>
+          AI could help detect when a family is building a multi-event purchase, flag organizations that need separate checkout steps, and proactively explain the grouping logic before users reach the payment screen. Instead of surfacing complexity only at the moment of checkout, the system could prepare users for it with context and guidance.
+        </p>
+        <p>
+          That would make the experience even more seamless: fewer surprises, fewer abandoned carts, and a more confident path from browsing to checkout.
         </p>
       </div>
     </section>

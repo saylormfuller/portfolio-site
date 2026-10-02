@@ -1,40 +1,145 @@
-<svg width="480" height="596" viewBox="0 0 480 596" xmlns="http://www.w3.org/2000/svg" role="img">
-  <title>External Renter Journey</title>
-  <desc>A flowchart showing the 7-step external renter journey</desc>
+<svg width="540" height="1460" viewBox="0 0 540 1460" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Current External Renter Flow</title>
+  <desc id="desc">A vertical flowchart showing the broken rental inquiry process.</desc>
 
-  <rect x="0" y="0" width="480" height="596" rx="16" fill="#FEF3DC"/>
-  <text x="36" y="44" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#2C2C2A">External Renter Journey</text>
+  <defs>
+    <style>
+      .step-text { fill: #F7F8FF; font-family: Arial, sans-serif; font-size: 12px; font-weight: 700; }
+      .peach-text { fill: #2b2929; font-family: Arial, sans-serif; font-size: 12px; font-weight: 700; }
+      .orange-text { fill: #fffaf6; font-family: Arial, sans-serif; font-size: 12px; font-weight: 700; }
+      .small-label { fill: #f4e5d0; font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; }
+      .small-label-dark { fill: #3c3631; font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; }
+      .connector { stroke: #2c2c2c; stroke-width: 2.5; fill: none; }
+      .connector-mid { stroke: #2c2c2c; stroke-width: 2; fill: none; }
+      .arrowhead { fill: #2c2c2c; }
+    </style>
+  </defs>
 
-  <rect x="36" y="60" width="408" height="48" rx="10" fill="#FEF3DC" stroke="#D3CDB8" stroke-width="1.2"/>
-  <text x="240" y="89" font-family="Georgia, serif" font-size="15" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Browse Facilities</text>
-  <line x1="240" y1="108" x2="240" y2="121" stroke="#6B67C4" stroke-width="1.5"/>
-  <polygon points="234,121 246,121 240,133" fill="#6B67C4"/>
+  <rect width="540" height="1460" fill="#000000"/>
 
-  <rect x="36" y="136" width="408" height="48" rx="10" fill="#FEF3DC" stroke="#D3CDB8" stroke-width="1.2"/>
-  <text x="240" y="165" font-family="Georgia, serif" font-size="15" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Submit Rental Request</text>
-  <line x1="240" y1="184" x2="240" y2="197" stroke="#6B67C4" stroke-width="1.5"/>
-  <polygon points="234,197 246,197 240,209" fill="#6B67C4"/>
+  <g>
+    <text x="30" y="28" fill="#F4E7BE" font-family="Georgia, serif" font-size="16" font-weight="700">Current External Renter Flow</text>
 
-  <rect x="36" y="212" width="408" height="48" rx="10" fill="#FEF3DC" stroke="#D3CDB8" stroke-width="1.2"/>
-  <text x="240" y="241" font-family="Georgia, serif" font-size="15" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Receive Quote</text>
-  <line x1="240" y1="260" x2="240" y2="273" stroke="#6B67C4" stroke-width="1.5"/>
-  <polygon points="234,273 246,273 240,285" fill="#6B67C4"/>
+    <rect x="63" y="46" width="414" height="38" rx="12" fill="#6E75E4" stroke="#4E5AE1" stroke-width="2"/>
+    <text x="270" y="72" text-anchor="middle" class="step-text">Inquires with School About Proposed Event</text>
 
-  <rect x="36" y="288" width="408" height="48" rx="10" fill="#FEF3DC" stroke="#D3CDB8" stroke-width="1.2"/>
-  <text x="240" y="317" font-family="Georgia, serif" font-size="14" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Upload Documents (Insurance / Waivers)</text>
-  <line x1="240" y1="336" x2="240" y2="349" stroke="#6B67C4" stroke-width="1.5"/>
-  <polygon points="234,349 246,349 240,361" fill="#6B67C4"/>
+    <line x1="270" y1="84" x2="270" y2="100" class="connector"/>
+    <polygon points="262,100 270,110 278,100" class="arrowhead"/>
 
-  <rect x="36" y="364" width="408" height="48" rx="10" fill="#FEF3DC" stroke="#D3CDB8" stroke-width="1.2"/>
-  <text x="240" y="393" font-family="Georgia, serif" font-size="15" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Track Approval Status</text>
-  <line x1="240" y1="412" x2="240" y2="425" stroke="#6B67C4" stroke-width="1.5"/>
-  <polygon points="234,425 246,425 240,437" fill="#6B67C4"/>
+    <rect x="88" y="114" width="364" height="38" rx="12" fill="#6E75E4" stroke="#4E5AE1" stroke-width="2"/>
+    <text x="270" y="140" text-anchor="middle" class="step-text">Shares Estimated Date, Time, and Attendance</text>
 
-  <rect x="36" y="440" width="408" height="48" rx="10" fill="#FEF3DC" stroke="#D3CDB8" stroke-width="1.2"/>
-  <text x="240" y="469" font-family="Georgia, serif" font-size="15" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Complete Payment</text>
-  <line x1="240" y1="488" x2="240" y2="501" stroke="#6B67C4" stroke-width="1.5"/>
-  <polygon points="234,501 246,501 240,513" fill="#6B67C4"/>
+    <line x1="270" y1="152" x2="270" y2="170" class="connector"/>
+    <polygon points="262,170 270,180 278,170" class="arrowhead"/>
 
-  <rect x="36" y="516" width="408" height="48" rx="10" fill="#FEF3DC" stroke="#D3CDB8" stroke-width="1.2"/>
-  <text x="240" y="545" font-family="Georgia, serif" font-size="15" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Reservation Confirmed</text>
+    <rect x="90" y="186" width="360" height="44" rx="12" fill="#F16B2D" stroke="#E14F1A" stroke-width="2"/>
+    <text x="270" y="214" text-anchor="middle" class="orange-text">Estimates Are Guesswork This Early</text>
+    <text x="270" y="229" text-anchor="middle" class="small-label">FRICTION</text>
+
+    <line x1="270" y1="230" x2="270" y2="247" class="connector"/>
+    <polygon points="262,247 270,257 278,247" class="arrowhead"/>
+
+    <rect x="63" y="266" width="414" height="38" rx="12" fill="#6E75E4" stroke="#4E5AE1" stroke-width="2"/>
+    <text x="270" y="292" text-anchor="middle" class="step-text">School Responds with Availability</text>
+
+    <line x1="270" y1="304" x2="270" y2="321" class="connector"/>
+    <polygon points="262,321 270,331 278,321" class="arrowhead"/>
+
+    <rect x="80" y="336" width="170" height="38" rx="10" fill="#EAD7BA" stroke="#B99E6D" stroke-width="2"/>
+    <text x="165" y="361" text-anchor="middle" class="peach-text">Requested Space Is Available</text>
+
+    <rect x="290" y="336" width="170" height="38" rx="10" fill="#EAD7BA" stroke="#B99E6D" stroke-width="2"/>
+    <text x="375" y="361" text-anchor="middle" class="peach-text">Space Is Unavailable</text>
+
+    <path d="M270 374 L270 392 L375 392 L375 416" class="connector-mid"/>
+    <path d="M270 374 L270 392 L165 392 L165 416" class="connector-mid"/>
+
+    <rect x="240" y="420" width="220" height="42" rx="12" fill="#F16B2D" stroke="#E14F1A" stroke-width="2"/>
+    <text x="350" y="447" text-anchor="middle" class="orange-text">Restarts Inquiry or Looks Elsewhere</text>
+    <text x="350" y="456" text-anchor="middle" class="small-label">FRICTION</text>
+
+    <line x1="350" y1="462" x2="350" y2="481" class="connector"/>
+    <polygon points="342,481 350,491 358,481" class="arrowhead"/>
+
+    <rect x="63" y="495" width="414" height="38" rx="12" fill="#6E75E4" stroke="#4E5AE1" stroke-width="2"/>
+    <text x="270" y="521" text-anchor="middle" class="step-text">Negotiates Space, Event Support, and Blackout Dates</text>
+
+    <line x1="270" y1="533" x2="270" y2="550" class="connector"/>
+    <polygon points="262,550 270,560 278,550" class="arrowhead"/>
+
+    <rect x="80" y="565" width="170" height="36" rx="10" fill="#EAD7BA" stroke="#B99E6D" stroke-width="2"/>
+    <text x="165" y="589" text-anchor="middle" class="peach-text">Quote Fits the Budget</text>
+
+    <rect x="290" y="565" width="170" height="36" rx="10" fill="#EAD7BA" stroke="#B99E6D" stroke-width="2"/>
+    <text x="375" y="589" text-anchor="middle" class="peach-text">Quote Exceeds the Budget</text>
+
+    <path d="M270 601 L270 619 L165 619 L165 646" class="connector-mid"/>
+    <path d="M270 601 L270 619 L375 619 L375 646" class="connector-mid"/>
+
+    <rect x="63" y="660" width="414" height="38" rx="12" fill="#6E75E4" stroke="#4E5AE1" stroke-width="2"/>
+    <text x="270" y="686" text-anchor="middle" class="step-text">Provides Insurance Information</text>
+
+    <line x1="270" y1="698" x2="270" y2="716" class="connector"/>
+    <polygon points="262,716 270,726 278,716" class="arrowhead"/>
+
+    <rect x="80" y="731" width="170" height="38" rx="10" fill="#EAD7BA" stroke="#B99E6D" stroke-width="2"/>
+    <text x="165" y="757" text-anchor="middle" class="peach-text">Coverage Meets Requirements</text>
+
+    <rect x="290" y="731" width="170" height="38" rx="10" fill="#EAD7BA" stroke="#B99E6D" stroke-width="2"/>
+    <text x="375" y="757" text-anchor="middle" class="peach-text">Coverage Falls Short</text>
+
+    <path d="M270 769 L270 788 L165 788 L165 818" class="connector-mid"/>
+    <path d="M270 769 L270 788 L375 788 L375 818" class="connector-mid"/>
+
+    <rect x="300" y="822" width="170" height="86" rx="14" fill="#362D2B" stroke="#2b2423" stroke-width="2"/>
+    <text x="385" y="856" text-anchor="middle" fill="#F7F8FF" font-family="Arial, sans-serif" font-size="28" font-weight="700">70%</text>
+    <text x="385" y="878" text-anchor="middle" fill="#F7F8FF" font-family="Arial, sans-serif" font-size="11">of rentals are abandoned here</text>
+
+    <path d="M270 904 L320 904" class="connector-mid"/>
+    <polygon points="320,896 331,904 320,912" class="arrowhead"/>
+
+    <rect x="63" y="920" width="414" height="38" rx="12" fill="#6E75E4" stroke="#4E5AE1" stroke-width="2"/>
+    <text x="270" y="946" text-anchor="middle" class="step-text">Tracks Approval Status by Email</text>
+
+    <line x1="270" y1="958" x2="270" y2="975" class="connector"/>
+    <polygon points="262,975 270,985 278,975" class="arrowhead"/>
+
+    <rect x="65" y="990" width="410" height="42" rx="12" fill="#F16B2D" stroke="#E14F1A" stroke-width="2"/>
+    <text x="270" y="1017" text-anchor="middle" class="orange-text">No Visibility into Where the Request Stands</text>
+    <text x="270" y="1029" text-anchor="middle" class="small-label">FRICTION</text>
+
+    <line x1="270" y1="1032" x2="270" y2="1049" class="connector"/>
+    <polygon points="262,1049 270,1059 278,1049" class="arrowhead"/>
+
+    <rect x="80" y="1066" width="170" height="38" rx="10" fill="#EAD7BA" stroke="#B99E6D" stroke-width="2"/>
+    <text x="165" y="1092" text-anchor="middle" class="peach-text">School Approves the Request</text>
+
+    <rect x="290" y="1066" width="170" height="38" rx="10" fill="#EAD7BA" stroke="#B99E6D" stroke-width="2"/>
+    <text x="375" y="1092" text-anchor="middle" class="peach-text">School Denies the Request</text>
+
+    <path d="M270 1104 L270 1120 L375 1120 L375 1141" class="connector-mid"/>
+    <path d="M270 1104 L270 1120 L165 1120 L165 1141" class="connector-mid"/>
+
+    <rect x="215" y="1148" width="240" height="42" rx="12" fill="#F16B2D" stroke="#E14F1A" stroke-width="2"/>
+    <text x="335" y="1175" text-anchor="middle" class="orange-text">Denied After Weeks of Back-and-Forth</text>
+
+    <line x1="335" y1="1190" x2="335" y2="1207" class="connector"/>
+    <polygon points="327,1207 335,1217 343,1207" class="arrowhead"/>
+
+    <rect x="63" y="1221" width="414" height="38" rx="12" fill="#6E75E4" stroke="#4E5AE1" stroke-width="2"/>
+    <text x="270" y="1247" text-anchor="middle" class="step-text">Submits Payment and Signed Waivers</text>
+
+    <line x1="270" y1="1259" x2="270" y2="1278" class="connector"/>
+    <polygon points="262,1278 270,1288 278,1278" class="arrowhead"/>
+
+    <rect x="65" y="1292" width="410" height="42" rx="12" fill="#F16B2D" stroke="#E14F1A" stroke-width="2"/>
+    <text x="270" y="1319" text-anchor="middle" class="orange-text">Documents Collected Off-Platform</text>
+    <text x="270" y="1331" text-anchor="middle" class="small-label">FRICTION</text>
+
+    <line x1="270" y1="1334" x2="270" y2="1353" class="connector"/>
+    <polygon points="262,1353 270,1363 278,1353" class="arrowhead"/>
+
+    <rect x="63" y="1367" width="414" height="38" rx="12" fill="#6E75E4" stroke="#4E5AE1" stroke-width="2"/>
+    <text x="270" y="1393" text-anchor="middle" class="step-text">Rental Finalized</text>
+  </g>
 </svg>

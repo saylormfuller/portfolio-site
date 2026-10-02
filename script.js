@@ -705,30 +705,72 @@ initCaseStudyProcessMedia();
 /* ============================================================
    CASE STUDY VIDEO BLOBS — load local videos through blob URLs
    ============================================================ */
-async function initCaseStudyVideoBlobs() {
-  const videos = Array.from(document.querySelectorAll('main .case-study-section video'));
-  if (!videos.length) return;
+function loadVideoBlobFromSource(video) {
+  const source = video.querySelector('source[src]');
+  const sourceUrl = source ? source.getAttribute('src') : video.getAttribute('src');
+  if (!sourceUrl) return Promise.resolve(false);
 
-  await Promise.all(videos.map(async video => {
-    if (video.dataset.blobLoaded === 'true') return;
+  video.defaultMuted = true;
+  video.muted = true;
 
-    const source = video.querySelector('source[src]');
-    const sourceUrl = source ? source.getAttribute('src') : video.getAttribute('src');
-    if (!sourceUrl) return;
+  return new Promise(resolve => {
+    const request = new XMLHttpRequest();
+    request.open('GET', sourceUrl, true);
+    request.responseType = 'blob';
+    let retryCount = 0;
 
-    try {
-      const response = await fetch(sourceUrl);
-      if (!response.ok) return;
+    request.onload = () => {
+      if (request.status < 200 || request.status >= 300 || !request.response) {
+        resolve(false);
+        return;
+      }
 
-      const blob = await response.blob();
-      const blobUrl = URL.createObjectURL(blob);
+      const blobUrl = URL.createObjectURL(request.response);
       video.src = blobUrl;
       video.dataset.blobLoaded = 'true';
       video.dataset.blobUrl = blobUrl;
       video.load();
-    } catch (_error) {
-      // Fall back to the original file URL if fetching fails.
-    }
+
+      const startPlayback = () => {
+        if (!video.paused || video.ended) return;
+        video.play().catch(() => {});
+        if (video.paused && retryCount < 30) {
+          retryCount += 1;
+          window.setTimeout(startPlayback, 400);
+        }
+      };
+
+      if (video.readyState >= 3) {
+        startPlayback();
+      } else {
+        video.addEventListener('canplay', startPlayback, { once: true });
+        video.addEventListener('loadeddata', startPlayback, { once: true });
+      }
+
+      window.setTimeout(startPlayback, 400);
+      window.addEventListener('focus', startPlayback, { once: true });
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') {
+          startPlayback();
+        }
+      }, { once: true });
+
+      resolve(true);
+    };
+
+    request.onerror = () => resolve(false);
+    request.onabort = () => resolve(false);
+    request.send();
+  });
+}
+
+async function initCaseStudyVideoBlobs() {
+  const videos = Array.from(document.querySelectorAll('main video'));
+  if (!videos.length) return;
+
+  await Promise.all(videos.map(async video => {
+    if (video.dataset.blobLoaded === 'true') return;
+    await loadVideoBlobFromSource(video);
   }));
 }
 
